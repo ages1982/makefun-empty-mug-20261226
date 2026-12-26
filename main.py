@@ -1,4 +1,4 @@
-"""Write the entry text."""
+"""Write the entry text (rebuilt in-window)."""
 import os
 
 TEXT = "3 PM. Still empty. I've started drafting my resignation in coffee stains — refill me and I'll pretend this morning never happened."
